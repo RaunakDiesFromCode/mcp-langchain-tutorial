@@ -1,0 +1,14 @@
+[project]
+name = "mcp-langchain-tutorial"
+version = "0.1.0"
+description = "Beginner-friendly tutorial for building MCP & FastMCP servers and connecting them to LangChain agents"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "httpx>=0.29.0",
+    "langchain>=1.5.2",
+    "langchain-groq>=1.2.1",
+    "langchain-mcp-adapters>=0.3.2",
+    "langgraph>=1.2.25",
+    "mcp>=1.30.0",
+]
